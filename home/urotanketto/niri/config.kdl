@@ -14,6 +14,10 @@ output "eDP-1" {
   scale 1.25
 }
 
+xwayland-satellite {
+  off
+}
+
 binds {
   // Terminal
   Mod+Return {
