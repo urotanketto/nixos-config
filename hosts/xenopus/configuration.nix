@@ -106,13 +106,14 @@
     enable = true;
     settings = {
       default_session = {
-        command = ''
-          ${pkgs.tuigreet}/bin/tuigreet \
-            --time \
-            --remember \
-            --cmd Hyprland
-        '';
-        user = "greeter";
+       # Keep the command on a single line for greetd's config parser.
+       command = lib.concatStringsSep " " [
+         "${pkgs.tuigreet}/bin/tuigreet"
+         "--time"
+         "--remember"
+         "--cmd Hyprland"
+       ];
+       user = "greeter";
       };
     };
   };
@@ -210,9 +211,7 @@
   };
 
   # Persist system logs across reboots
-  services.journald.extraConfig = ''
-    Storage=persistent
-  '';
+  services.journald.settings.Journal.Storage = "persistent";
 
   hardware.enableRedistributableFirmware = true;
 
