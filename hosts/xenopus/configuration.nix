@@ -156,7 +156,7 @@
     emoji = [ "Noto Color Emoji" ];
   };
 
-  security.pam.services.pyprlock = {};
+  security.pam.services.hyprlock = {};
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
