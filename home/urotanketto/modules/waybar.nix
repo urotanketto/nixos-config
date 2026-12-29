@@ -6,7 +6,7 @@
     "layer": "top",
     "position": "top",
 
-    "modules-left": ["hyprland/workspaces"],
+    "modules-left": ["niri/workspaces"],
     "modules-center": ["clock"],
     "modules-right": ["network", "pulseaudio", "battery", "tray"],
 
