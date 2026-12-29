@@ -35,6 +35,11 @@ binds {
     close-window;
   }
 
+  // Lock screen
+  Mod+L {
+    spawn "hyprlock";
+  }
+
   //Move focus
   Alt+H {
     focus-column-left;
