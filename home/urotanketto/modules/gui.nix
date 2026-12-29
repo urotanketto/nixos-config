@@ -48,7 +48,6 @@
     grim slurp
     wl-clipboard
     cliphist
-    hyprlock
     hypridle
     polkit_gnome
   ];

@@ -14,6 +14,7 @@
     ./modules/firefox.nix
     ./modules/vimium.nix
     ./modules/niri.nix
+    ./modules/hyprlock.nix
   ];
 }
 

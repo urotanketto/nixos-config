@@ -146,25 +146,5 @@ in
       on-resume  = hyprctl dispatch dpms on
     }
   '';
-
-  xdg.configFile."hypr/hyprlock.conf".text = ''
-    general{
-      disable_loading_bar = true
-      hide_cursor = true
-    }
-
-    background {
-      color = rgba(16, 18, 26, 1.0)
-    }
-
-    input-field{
-      size = 300, 50
-      outline_thickness = 2
-      dots_size = 0.2
-      dots_spacing = 0.35
-      dots_center = true
-      placeholder_text = <i>locked</i>
-    }
-  '';
 }
 
