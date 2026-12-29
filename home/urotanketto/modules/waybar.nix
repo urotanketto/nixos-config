@@ -30,7 +30,7 @@
         "Font Awesome 7 Free",
         "Font Awesome 7 Brands",
         "Noto Sans",
-        "Noto Sand CJK JP",
+        "Noto Sans CJK JP",
         "Noto Color Emoji",
         sans-serif;
       font-size: 11px;
