@@ -19,6 +19,12 @@ xwayland-satellite {
   off
 }
 
+switch-events {
+  lid-close {
+    spawn "systemctl" "--user" "start" "lock-session.service";
+  }
+}
+
 binds {
   // Terminal
   Mod+Return {

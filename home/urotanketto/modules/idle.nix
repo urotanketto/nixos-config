@@ -69,4 +69,16 @@ in
       WantedBy = [ "niri.service" ];
     };
   };
+
+  systemd.user.services.lock-session = {
+    Unit = {
+      Description = "Lock the current Wayland session";
+      ConditionEnvironment = "WAYLAND_DISPLAY";
+    };
+
+    Service = {
+      Type = "oneshot";
+      ExecStart = "${lockBeforeSleep}";
+    };
+  };
 }
