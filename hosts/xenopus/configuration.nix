@@ -111,7 +111,7 @@
          "${pkgs.tuigreet}/bin/tuigreet"
          "--time"
          "--remember"
-         "--cmd Hyprland"
+         "--cmd niri-session"
        ];
        user = "greeter";
       };
