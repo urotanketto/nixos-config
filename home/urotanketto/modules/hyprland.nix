@@ -34,7 +34,7 @@ in
     bind = $mod, Return, exec, ${terminal}
     bind = $mod, D, exec, wofi --show drun
     bind = $mod, Q, killactive
-    bind = $mod, L, exec, hyprlock
+    bind = $mod, L, exec, swaylock -f
     bind = $mod, M, exit
 
     bind = $mod SHIFT, S, exec, grim -g "$(slurp" ~/Pictures/screenshot-$(date +%F-%H%M%S).png
@@ -131,13 +131,13 @@ in
 
   xdg.configFile."hypr/hypridle.conf".text = ''
     general {
-      lock_cmd = hyprlock
+      lock_cmd = swaylock -f
       ignore_dbus_inhibit = false
     }
 
     listener {
       timeout = 300
-      on-timeout = hyprlock
+      on-timeout = swaylock -f
     }
 
     listener {

@@ -21,7 +21,7 @@ xwayland-satellite {
 
 switch-events {
   lid-close {
-    spawn "systemctl" "--user" "start" "lock-session.service";
+    spawn "swaylock" "-f";
   }
 }
 
@@ -43,7 +43,7 @@ binds {
 
   // Lock screen
   Mod+L {
-    spawn "hyprlock";
+    spawn "swaylock" "-f";
   }
 
   //Move focus
