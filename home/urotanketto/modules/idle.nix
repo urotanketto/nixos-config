@@ -14,7 +14,7 @@ let
     done
   '';
 
-  lockBeforeSleep = pkgs.writeShellScript "lock-before-sleep" ''
+  lockSession = pkgs.writeShellScript "lock-session" ''
     locked="$(${pkgs.systemd}/bin/loginctl show-session auto -p LockedHint --value)" || exit 1
 
     if [ "$locked" = "yes" ]; then
@@ -22,7 +22,7 @@ let
     fi
 
     ${pkgs.systemd}/bin/systemd-run --user \
-      --unit=hyprlock-before-sleep \
+      --unit=hyprlock-session \
       --service-type=exec \
       --collect \
       ${pkgs.hyprlock}/bin/hyprlock --grace 0 || exit 1
@@ -61,7 +61,7 @@ in
 
     Service = {
       Type = "simple";
-      ExecStart = "${pkgs.swayidle}/bin/swayidle -w before-sleep ${lockBeforeSleep}";
+      ExecStart = "${pkgs.swayidle}/bin/swayidle -w before-sleep ${lockSession}";
       Restart = "on-failure";
     };
 
@@ -78,7 +78,7 @@ in
 
     Service = {
       Type = "oneshot";
-      ExecStart = "${lockBeforeSleep}";
+      ExecStart = "${lockSession}";
     };
   };
 }
