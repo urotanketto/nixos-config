@@ -36,6 +36,11 @@ binds {
     spawn "wofi" "--show" "drun";
   }
 
+  // clipboard history
+  Mod+V {
+    spawn "~/.local/bin/cliphist-wofi";
+  }
+
   // Close focused window
   Mod+Q {
     close-window;
