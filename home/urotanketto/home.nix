@@ -15,6 +15,7 @@
     ./modules/vimium.nix
     ./modules/niri.nix
     ./modules/idle.nix
+    ./modules/clipboard.nix
   ];
 }
 

@@ -48,7 +48,6 @@
     swaybg
     grim slurp
     wl-clipboard
-    cliphist
     hypridle
     polkit_gnome
   ];
