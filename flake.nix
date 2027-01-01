@@ -61,6 +61,10 @@
         }
       ];
     };
+
+    devShells.${system}.tagane = import ./devshells/tagane.nix {
+      pkgs = nixpkgs.legacyPackages.${system};
+    };
   };
 }
 
