@@ -51,6 +51,7 @@
     lm_sensors
     gh
     gcc binutils
+    gnumake
 
     # --- Go ---
     go
